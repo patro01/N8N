@@ -1,0 +1,5 @@
+# N8N data - contains workflows and credentials
+n8n_data/
+
+# Docker
+.env
